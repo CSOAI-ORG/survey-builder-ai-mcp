@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/survey-builder-ai-mcp -->
-[![MCP Scorecard: 86/100](https://img.shields.io/badge/proofof.ai-86%2F100-5b21b6)](https://proofof.ai/scorecard/survey-builder-ai-mcp.html)
 
 # Survey Builder Ai MCP
 
@@ -12,7 +11,6 @@ mcp-name: io.github.CSOAI-ORG/survey-builder-ai-mcp
 # Survey Builder Ai
 
 [![PyPI](https://img.shields.io/pypi/v/survey-builder-ai-mcp)](https://pypi.org/project/survey-builder-ai-mcp/) [![Python](https://img.shields.io/pypi/pyversions/survey-builder-ai-mcp)](https://pypi.org/project/survey-builder-ai-mcp/)
-
 
 > By [MEOK AI Labs](https://meok.ai) — Create surveys, validate questions, collect responses, and generate analysis reports.
 
@@ -98,11 +96,8 @@ Build something that touches users? You need compliance. MEOK ships 38 governanc
 npx meok-setup --pack governance
 ```
 
-
 → Full catalogue: [councilof.ai](https://councilof.ai)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
-
-
 
 ## Configuration
 
